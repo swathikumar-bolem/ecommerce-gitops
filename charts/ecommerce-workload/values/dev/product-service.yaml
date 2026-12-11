@@ -1,5 +1,5 @@
 image:
-  reference: kumarbolem/product-service@sha256:99cbf6d5a6b9394149e2f0e68c2e2b4291b86199f95b7e930022d9777adb33c6
+  reference: kumarbolem/product-service@sha256:042ed74802bf57def7c737a47f204044f46211f9ba03fe5351d40b601bf24d4d
 autoscaling:
   minReplicas: 2
   maxReplicas: 4
